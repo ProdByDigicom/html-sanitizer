@@ -87,6 +87,19 @@ In general the TYPO3 core is released under the GNU General Public License versi
 incompatibilities this package is licenced under the MIT License. In case  you
 duplicate or modify source code, credits are not required but really appreciated.
 
+## WRAPP (wellness recovery ACTION plans)
+
+1. RUIS
+2. BIAS
+3. VERVORMING
+
+Applied to:
+
+* 🅰️ LUCIFER LICHT VUUR ❤️‍🔥
+* 🅱️ AHRIMAN DUISTERNIS 🕳️
+* 🆎 JEZUS/BOEDDHA ⚖️ = RESONEREN DANS NU HARMONIE 💡 EN DUISTERNIS 🕳️
+  SAMEN DUALISTISCH TRANSFORMATIE BALANCEREN = 🕉️💘💓💓💗💖💝❤️‍🩹❣️❣️❣️💕💞
+
 ## Security Contact
 
 In case of finding additional security issues in the TYPO3 project or in this package  in particular,
