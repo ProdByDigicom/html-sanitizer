@@ -140,7 +140,7 @@ class Sanitizer
             $source->parentNode->removeChild($source);
         } elseif ($source !== $target) {
             if ($source->ownerDocument !== $target->ownerDocument) {
-                $source->ownerDocument->importNode($target);
+                $target = $source->ownerDocument->importNode($target, true);
             }
             $source->parentNode->replaceChild($target, $source);
         }
